@@ -22,5 +22,13 @@ Two modes are planned:
 | Received with | An SSB receiver | An SDR (from I/Q, for the best range), or the loudspeaker audio of an ordinary FM radio |
 | Sister project | Mondrian (HF voice) | Escher (VHF/UHF voice) |
 
+## Credits
+
+The idea of sending a neural network's values straight onto radio carriers, trained through a simulated channel,
+comes from [FreeDV RADE](https://freedv.org/radio-autoencoder/) by David Rowe, Jean-Marc Valin and the FreeDV
+team, who did it for speech. [SSTVAE](https://github.com/arodland/SSTVAE) by Andrew Rodland applied it to
+pictures on HF first and is on the air today. Rembrandt is an independent design and shares no code or weights
+with either.
+
 **Status: placeholder.** Work started on 20 December 2026, on the SSB mode. Nothing to run yet, and nothing has
 been on the air.
